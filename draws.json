@@ -1,8 +1,13 @@
 {
-  "updatedAt": "2026-12-01T01:53:22.028Z",
+  "updatedAt": "2026-12-02T10:45:59.818Z",
   "source": "https://lotto.sina.cn/trend/lotto_zst_proxy.d.json?lottoType=3d&actionType=chzs&type=50&sourceName=bd&callback=zst",
   "fallbackSource": "https://www.cwl.gov.cn/cwl_admin/front/cwlkj/search/kjxx/findDrawNotice?name=3d&issueCount=30",
   "draws": {
+    "2026-12-01": {
+      "issue": "2026321",
+      "number": "089",
+      "source": "sina"
+    },
     "2026-11-30": {
       "issue": "2026320",
       "number": "370",
